@@ -1,6 +1,6 @@
 # ☁️ cloud-journey
 
-Documenting my path from Email Marketing Specialist to cloud engineer, one step at a time.
+Documenting my path from marketer  to cloud engineer, one step at a time.
 
 ## 🗺️ Roadmap
 - [x] Set up dev environment (Homebrew, Git, GitHub CLI)
